@@ -1,0 +1,10 @@
+---
+description: Documentation maintenance rules for repo maps, plans, and runbooks
+globs: "**/*.md,**/*.mdx"
+alwaysApply: false
+---
+
+- Keep root instruction files short and operational
+- Move long-form explanation into indexed docs
+- Remove conflicting duplicated guidance when you find it
+- Mark examples clearly as examples so they are not mistaken for enforcement

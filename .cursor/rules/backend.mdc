@@ -1,0 +1,10 @@
+---
+description: Backend guardrails for service and core layers
+globs: src/**/*.cs,tests/**/*.cs
+alwaysApply: false
+---
+
+- Preserve architectural boundaries between API, core, and tests
+- Prefer narrow changes over broad refactors
+- Ask before dependency, schema, or public API changes
+- If a plan exists for the task, follow that plan before editing code

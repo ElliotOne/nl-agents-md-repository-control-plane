@@ -1,0 +1,9 @@
+---
+description: Backend rules for Cursor
+globs: src/**/*.cs,tests/**/*.cs
+alwaysApply: false
+---
+
+- keep changes narrow
+- preserve layer boundaries
+- use plans for broad changes

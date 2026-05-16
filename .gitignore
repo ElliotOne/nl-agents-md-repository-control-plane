@@ -1,0 +1,11 @@
+# Personal and local agent memory
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+
+# Build artifacts if this template is copied into a runnable repo
+bin/
+obj/
