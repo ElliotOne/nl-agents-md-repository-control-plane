@@ -73,6 +73,7 @@ and adapted to live codebases.
 +-- AGENTS.md
 +-- CLAUDE.md
 +-- GEMINI.md
++-- LICENSE
 +-- README.md
 +-- docs/
 |   +-- architecture/
@@ -143,3 +144,15 @@ need tests, approvals, hooks, and policy code.
 ## License
 
 See the [LICENSE](LICENSE) file for details.
+
+## Contributing
+
+Contributions are welcome for improvements within current project scope.
+
+Suggested areas:
+
+- add more adapter examples for coding tools without duplicating root guidance
+- expand rollout plans for teams adopting repository control planes
+- add validation checks for broken links and conflicting instruction files
+- improve examples for plan scope, escalation rules, and verification steps
+- document patterns for keeping long-form project knowledge under `docs/`
